@@ -19,9 +19,9 @@
 
 # 홈
 
-### 게시물
+### 배너
 
-[배너](https://github.com/A-fume/A.fume.Server/wiki/배너)
+[배너 조회](https://github.com/A-fume/A.fume.Server/wiki/배너-조회)
 
 ### 오늘의 향수
 
@@ -30,6 +30,8 @@
 [오늘의 향수 작성](https://github.com/A-fume/A.fume.Server/wiki/오늘의-향수-작성)
 
 [오늘의 향수 수정](https://github.com/A-fume/A.fume.Server/wiki/오늘의-향수-수정)
+
+[오늘의 향수 삭제](https://github.com/A-fume/A.fume.Server/wiki/오늘의-향수-삭제)
 
 ### 향수 매거진
 
