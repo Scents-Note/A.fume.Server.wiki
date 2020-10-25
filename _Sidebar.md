@@ -132,3 +132,11 @@
 # 커뮤니티
 
 # SHOP
+
+----
+
+# Use Case
+
+# Sequence Diagram
+
+# Class Diagram
