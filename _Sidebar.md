@@ -138,7 +138,9 @@
 # Architecture
 
 ## Use Case
+
 [Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
+
 [Use Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/Use-Case-Diagram)
 
 ## Sequence Diagram
