@@ -56,7 +56,7 @@
 
 ## Usecase Name Format
 
-* FUM-000-000-XXXX
+* FUM-UCS-000-000-XXXX
 
 	| Key   | 설명 |
 	|-------| :-- |
