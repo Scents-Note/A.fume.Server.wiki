@@ -1,7 +1,6 @@
 # A.fume Project
 
-## REST API
-
+## [Rest API](https://github.com/A-fume/A.fume.Server/wiki/)
 <details>
   <summary>API Detail</summary>
 
