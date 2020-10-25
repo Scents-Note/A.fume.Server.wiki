@@ -141,6 +141,12 @@
 
 [Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
 
+<details>
+  <summary>Use Case Detail</summary>
+  
+- [Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
+</details>
+
 [Use Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/Use-Case-Diagram)
 
 ## Sequence Diagram
