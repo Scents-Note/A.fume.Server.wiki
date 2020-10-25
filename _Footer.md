@@ -1,4 +1,4 @@
-[API Endpoint](https://github.com/A-fume/A.fume.Server/wiki/)
+[Rest API](https://github.com/A-fume/A.fume.Server/wiki/)
 
 [User Case](https://github.com/A-fume/A.fume.Server/wiki/User-Case)
 
