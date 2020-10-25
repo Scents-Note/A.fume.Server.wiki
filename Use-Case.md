@@ -69,8 +69,6 @@
 
 ## Usecases
 
-* [SMV-UCS-000-001-사용자 로그인](usecases/SMV-UCS-000-001-사용자_로그인.md)
-
-
+* [FUM-UCS-000-001-사용자 회원가입](usecases/FUM-UCS-000-001-사용자_회원가입.md)
 
 > [Reference link](https://github.com/mc500/smv/blob/master/docs/Overview.md)
