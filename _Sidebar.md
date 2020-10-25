@@ -138,9 +138,7 @@
 
 </details>
 
-## Use Case
-
-[Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
+## [Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
 
 <details>
   <summary>Use Case Detail</summary>
@@ -169,14 +167,11 @@
 
 * [FUM-UCS-001-003-향수 추천](https://github.com/A-fume/A.fume.Server/wiki/FUM-UCS-001-003-향수_추천)
 
-_TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에 아래 내용 수정 필요_
-
 * [FUM-UCS-001-004-향수 후기 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-UCS-001-004-향수_후기_작성) 
 
 * [FUM-UCS-001-005-향수 후기 좋아요](https://github.com/A-fume/A.fume.Server/wiki/FUM-UCS-001-005-향수_후기_좋아요)
 
 * [FUM-UCS-001-006-향수 후기 댓글 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-UCS-001-006-향수_후기_댓글_작성)
-
 
 > 002: 위시리스트
 
@@ -204,9 +199,7 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 
 * [FUM-UCS-004-005-향수 취향 분석](https://github.com/A-fume/A.fume.Server/wiki/FUM-UCS-004-004-향수_취향_분석)
 
-
 > 005: 설정
-
 
 > 006: 커뮤니티
 
@@ -214,11 +207,10 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 
 </details>
 
-[Use Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/Use-Case-Diagram)
+## [Use Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/Use-Case-Diagram)
 
-## Sequence Diagram
+## [Sequence Diagram](https://github.com/A-fume/A.fume.Server/wiki/Sequence-Diagram)
 
-[Sequence Diagram](https://github.com/A-fume/A.fume.Server/wiki/Sequence-Diagram)
 <details>
   <summary>Sequence Diagram Detail</summary>
 
@@ -279,9 +271,7 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 
 * [FUM-SEQ-004-005-향수 취향 분석](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-004-향수_취향_분석)
 
-
 > 005: 설정
-
 
 > 006: 커뮤니티
 
@@ -289,11 +279,6 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 
 </details>
 
-## Class Diagram
+## [Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
 
-[Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
-
-
-## ER Diagram
-
-[ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
+## [ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
