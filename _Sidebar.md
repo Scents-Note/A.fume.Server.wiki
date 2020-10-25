@@ -1,5 +1,7 @@
 
 ## Server URL
+<details>
+  <summary>API Detail</summary>
 
 ## Sign
 
@@ -133,13 +135,14 @@
 
 ## SHOP
 
----  
+</details>
 
 # Architecture
 
 ## Use Case
 
 [Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
+
 <details>
   <summary>Use Case Detail</summary>
 
