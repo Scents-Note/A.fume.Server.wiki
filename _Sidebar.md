@@ -136,7 +136,18 @@
 ----
 
 # Use Case
+[Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
+[Use Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/Use-Case-Diagram)
 
 # Sequence Diagram
 
+[Sequence Diagram](https://github.com/A-fume/A.fume.Server/wiki/Sequence-Diagram)
+
 # Class Diagram
+
+[Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
+
+
+# ER Diagram
+
+[ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
