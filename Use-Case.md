@@ -69,6 +69,72 @@
 
 ## Usecases
 
+> 000: 사용자
+
 * [FUM-UCS-000-001-사용자 회원가입](usecases/FUM-UCS-000-001-사용자_회원가입.md)
+
+* [FUM-UCS-000-002-사용자 로그인](usecases/FUM-UCS-000-002-사용자_로그인.md)
+
+* [FUM-UCS-000-003-사용자 프로필설정](usecases/FUM-UCS-000-003-사용자_프로필설정.md)
+
+* [FUM-UCS-000-004-사용자 아이디찾기](usecases/FUM-UCS-000-004-사용자_아이디찾기.md)
+
+* [FUM-UCS-000-005-사용자 비밀번호찾기](usecases/FUM-UCS-000-005-사용자_비밀번호찾기.md)
+
+* [FUM-UCS-000-006-사용자 로그아웃](usecases/FUM-UCS-000-006-사용자_로그아웃.md)
+
+* [FUM-UCS-000-007-사용자 회원탈퇴](usecases/FUM-UCS-000-007-사용자_회원탈퇴.md)
+
+> 001: 향수 정보
+
+* [FUM-UCS-001-001-향수 검색](usecases/FUM-UCS-001-001-향수_검색.md)
+
+* [FUM-UCS-001-002-향수 정보 조회](usecases/FUM-UCS-001-002-향수_정보_조회.md)
+
+* [FUM-UCS-001-003-향수 추천](usecases/FUM-UCS-001-003-향수_추천.md)
+
+> 후기 or 시향기에 대한 내용 구체적으로 정해진 이후에 아래 내용 수정 필요
+
+* [FUM-UCS-001-004-향수 후기 작성](usecases/FUM-UCS-001-004-향수_후기_작성.md) 
+
+* [FUM-UCS-001-005-향수 후기 좋아요](usecases/FUM-UCS-001-005-향수_후기_좋아요.md)
+
+* [FUM-UCS-001-006-향수 후기 댓글 작성](usecases/FUM-UCS-001-006-향수_후기_댓글_작성.md)
+
+
+> 002: 위시리스트
+
+* [FUM-UCS-002-001-위시리스트 추가](usecases/FUM-UCS-002-001-위시리스트_추가.md)
+
+* [FUM-UCS-002-002-위시리스트 순서 바꾸기](usecases/FUM-UCS-002-002-위시리스트_순서_바꾸기.md)
+
+* [FUM-UCS-002-003-위시리스트 삭제](usecases/FUM-UCS-002-003-위시리스트_삭제.md)
+
+> 003: 시향노트
+
+* [FUM-UCS-003-001-시향 노트 작성](usecases/FUM-UCS-003-001-시향노트_작성.md)
+
+* [FUM-UCS-003-002-시향 노트 조회](usecases/FUM-UCS-003-002-시향노트_조회.md)
+
+> 004: 컬렉션
+
+* [FUM-UCS-004-001-컬렉션 조회](usecases/FUM-UCS-004-001-컬렉션_조회.md)
+
+* [FUM-UCS-004-002-컬렉션 등록](usecases/FUM-UCS-004-002-컬렉션_등록.md)
+
+* [FUM-UCS-004-003-컬렉션 수정](usecases/FUM-UCS-004-003-컬렉션_수정.md)
+
+* [FUM-UCS-004-004-컬렉션 삭제](usecases/FUM-UCS-004-004-컬렉션_삭제.md)
+
+* [FUM-UCS-004-005-향수 취향 분석](usecases/FUM-UCS-004-004-향수_취향_분석.md)
+
+
+> 005: 설정
+
+
+> 006: 커뮤니티
+
+> 007: shop
+
 
 > [Reference link](https://github.com/mc500/smv/blob/master/docs/Overview.md)
