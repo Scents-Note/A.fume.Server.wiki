@@ -1,5 +1,7 @@
+# A.fume Project
 
-## Server URL
+## REST API
+
 <details>
   <summary>API Detail</summary>
 
@@ -136,8 +138,6 @@
 ## SHOP
 
 </details>
-
-# Architecture
 
 ## Use Case
 
