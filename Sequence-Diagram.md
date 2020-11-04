@@ -49,15 +49,6 @@
 
 * [FUM-SEQ-001-003-향수 추천](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-001-003-향수_추천)
 
-_TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에 아래 내용 수정 필요_
-
-* [FUM-SEQ-001-004-향수 후기 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-001-004-향수_후기_작성) 
-
-* [FUM-SEQ-001-005-향수 후기 좋아요](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-001-005-향수_후기_좋아요)
-
-* [FUM-SEQ-001-006-향수 후기 댓글 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-001-006-향수_후기_댓글_작성)
-
-
 > 002: 위시리스트
 
 * [FUM-SEQ-002-001-위시리스트 추가](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-002-001-위시리스트_추가)
@@ -66,24 +57,35 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 
 * [FUM-SEQ-002-003-위시리스트 삭제](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-002-003-위시리스트_삭제)
 
-> 003: 시향노트
+* [FUM-SEQ-002-004-위시리스트 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-002-004-위시리스트_조회)
 
-* [FUM-SEQ-003-001-시향 노트 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-001-시향노트_작성)
+> 003: 시향기
 
-* [FUM-SEQ-003-002-시향 노트 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-002-시향노트_조회)
+* [FUM-SEQ-003-001-시향기 작성](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-001-시향기_작성)
 
-> 004: 컬렉션
+* [FUM-SEQ-003-002-향수의 시향기 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-002-향수의_시향기_조회)
 
-* [FUM-SEQ-004-001-컬렉션 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-001-컬렉션_조회)
+* [FUM-SEQ-003-003-나의 시향기 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-003-나의_시향기_조회)
 
-* [FUM-SEQ-004-002-컬렉션 등록](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-002-컬렉션_등록)
+* [FUM-SEQ-003-004-시향기 공유](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-004-시향기_공유)
 
-* [FUM-SEQ-004-003-컬렉션 수정](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-003-컬렉션_수정)
+* [FUM-SEQ-003-005-시향기 삭제](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-005-시향기_공유)
 
-* [FUM-SEQ-004-004-컬렉션 삭제](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-004-컬렉션_삭제)
+* [FUM-SEQ-003-006-시향기 좋아요](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-003-006-시향기_좋아요)
 
-* [FUM-SEQ-004-005-향수 취향 분석](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-004-향수_취향_분석)
+> 004: 마이퍼퓸
 
+* [FUM-SEQ-004-001-마이퍼퓸 조회](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-001-마이퍼퓸_조회)
+
+* [FUM-SEQ-004-002-마이퍼퓸 등록](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-002-마이퍼퓸_등록)
+
+* [FUM-SEQ-004-003-마이퍼퓸 수정](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-003-마이퍼퓸_수정)
+
+* [FUM-SEQ-004-004-마이퍼퓸 삭제](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-004-마이퍼퓸_삭제)
+
+* [FUM-SEQ-004-005-마이퍼퓸 순서 바꾸기](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-005-마이퍼퓸_순서_바꾸기)
+
+* [FUM-SEQ-004-006-향수 취향 분석](https://github.com/A-fume/A.fume.Server/wiki/FUM-SEQ-004-006-향수_취향_분석)
 
 > 005: 설정
 
@@ -91,6 +93,5 @@ _TODO:  후기 or 시향기에 대한 내용 구체적으로 정해진 이후에
 > 006: 커뮤니티
 
 > 007: shop
-
 
 > [Reference link](https://github.com/mc500/smv/blob/master/docs/Overview.md)
