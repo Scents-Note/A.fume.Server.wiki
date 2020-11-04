@@ -1,6 +1,6 @@
 [Rest API](https://github.com/A-fume/A.fume.Server/wiki/)
 
-[User Case](https://github.com/A-fume/A.fume.Server/wiki/User-Case)
+[Use Case](https://github.com/A-fume/A.fume.Server/wiki/Use-Case)
 
 [User Case Diagram](https://github.com/A-fume/A.fume.Server/wiki/User-Case-Diagram)
 
