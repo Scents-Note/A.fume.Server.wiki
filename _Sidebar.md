@@ -296,3 +296,5 @@
 ## [Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
 
 ## [ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
+
+## [3-Layer Architecture](https://github.com/A-fume/A.fume.Server/wiki/3-Layer-Architecture)
