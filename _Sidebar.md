@@ -1,5 +1,11 @@
 # A.fume Project
 
+## [Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
+
+## [ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
+
+## [Layer Architecture](https://github.com/A-fume/A.fume.Server/wiki/Layer-Architecture)
+
 ## [Rest API](https://github.com/A-fume/A.fume.Server/wiki/)
 <details>
   <summary>API Detail</summary>
@@ -292,9 +298,3 @@
 > 007: shop
 
 </details>
-
-## [Class Diagram](https://github.com/A-fume/A.fume.Server/wiki/Class-Diagram)
-
-## [ER Diagram](https://github.com/A-fume/A.fume.Server/wiki/ER-Diagram)
-
-## [3-Layer Architecture](https://github.com/A-fume/A.fume.Server/wiki/3-Layer-Architecture)
