@@ -49,12 +49,12 @@ VO 내부에 선언된 **속성(필드)의 모든 값들이 VO 객체마다 값�
 
 ## A. 세분화를 하는 이유
 
-![image](https://user-images.githubusercontent.com/9072200/126597360-020b467a-f7f0-4a4b-9ecf-52dd8f60710d.png)
-
 1. Entity와 DTO를 분리해서 관리해야 하는 이유는 DB Layer와 **Application** Layer 사이의 역할을 분리 하기 위해서다. 
 2. 만약 모든 Layer에서 동일한 model을 사용한다면 Response의 양식이 변경될 때 마다 Model이 변경된다. 하지만 이 Model는 가장 하단 Layer인 Persistence Layer에서 의존하기 때문에 결국 Model의 변경은 모든 Layer에 영향을 주게 된다. Client에 요청이 들어올 때마다 model을 수정하는 것은 시스템에 큰 영향을 끼치기 때문에 이로부터 방어할 필요가 잆다. 그 방법이 Client와 소통하는 model과 DB에서 사용하는 Model을 분리하는 것이다. 이때 Client와 소통하는 객체를 DTO로 정의하고, DB에서 사용하는 객체를 Model으로 정의한다. 이로서 Client에서 변경이 요청이 들어오는 경우 DTO에서만 변경이 일어나며, Persistance Layer는 안정성을 얻을 수 있다.
 
 # B. Afume에서 정의
+
+![image](https://user-images.githubusercontent.com/9072200/126597360-020b467a-f7f0-4a4b-9ecf-52dd8f60710d.png)
 
 ## Model
 
