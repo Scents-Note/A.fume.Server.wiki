@@ -1,6 +1,6 @@
 # Afume-Server는 아래 Layer 구조를 가진다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84f91cb2-c4e3-46f3-b2d8-0d02c38bebc2/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84f91cb2-c4e3-46f3-b2d8-0d02c38bebc2/Untitled.png)
+![untitled](![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84f91cb2-c4e3-46f3-b2d8-0d02c38bebc2/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84f91cb2-c4e3-46f3-b2d8-0d02c38bebc2/Untitled.png))
 
 # 1. Layer Rule
 
