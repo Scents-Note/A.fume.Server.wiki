@@ -65,7 +65,8 @@ name은 workflow의 이름을 정의한다. 이 이름은 Github Action 탭에�
 name: Execute Mocha Test
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2ecf090e-bff6-48c0-b8f9-9ac7a78964f2/Untitled.png)
+![image](https://user-images.githubusercontent.com/9072200/153236949-70aaa097-6811-4d26-8548-3f91ed41806f.png)
+
 
 ### on 속성
 
@@ -186,24 +187,23 @@ steps는 job을 정의하는 각각의 Comman를 선언한다.
         
         Girhub Repository > Settings > Secrets > Actions
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6403af8c-08fb-4b52-b555-65e8602698b5/Untitled.png)
+        ![스크린샷 2022-02-10 오전 12 49 18](https://user-images.githubusercontent.com/9072200/153237280-9689ab9a-2c78-4571-a9ca-1268e86882b4.png)
         
         `Repository secrets` 에서 확인할 수 있으며 `New repository secret` 로 추가할 수 있다.
         
         환경변수는 생성, 삭제 및 업데이트만 가능하다. 즉 환경변수의 값을 읽을 수는 없다. (읽을 수 없다는 제약을 통해서 해당 값을 보호할 수 있다.)
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/226ffb98-bd19-4af9-a21a-7ab0a2e282dd/Untitled.png)
+        ![스크린샷 2022-02-10 오전 12 49 39](https://user-images.githubusercontent.com/9072200/153237360-83070136-4fd8-46c0-bf49-e5587f1bf182.png)
         
         Secret 생성은 name에 변수명 Value에 값을 넣으면 된다.
-        
-         
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/59658dbc-b414-4071-9ec6-2555c5f743ee/Untitled.png)
-        
+
+        ![스크린샷 2022-02-10 오전 12 50 04](https://user-images.githubusercontent.com/9072200/153237439-c5ac73d1-01b9-4216-b74f-0ed7d9d5fcb4.png)
+     
     
     워크플로우 결과 화면
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0743fdb-675a-47f0-b0df-bd9f027582cf/Untitled.png)
+        ![스크린샷 2022-02-10 오전 12 48 32](https://user-images.githubusercontent.com/9072200/153237127-13cb1859-933f-4c99-9f7b-c5c59a00dea9.png)
+
     
 
 각각 항목에 대해서 확대하여 확인 할 수 있다.
@@ -223,7 +223,8 @@ github Action을 통해서 배포를 수행하기 위해서는 실제 서버에�
 
 Github > Repo > Settings > Actions > Runner에서 New self-hosted runner를 통해 등록해줘야 한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c747369b-a73b-4474-afd9-c1a0b986d3a8/Untitled.png)
+![스크린샷 2022-02-10 오전 12 50 37](https://user-images.githubusercontent.com/9072200/153237548-1ef44e18-929e-447d-b1dc-2194fef9f34d.png)
+
 
 등록하는 방법은 클릭 이후에 나타나는 가이드를 따라가면 된다.
 
@@ -239,9 +240,7 @@ Github > Repo > Settings > Actions > Runner에서 New self-hosted runner를 통�
 deploy의 경우 production과 development 버전 각각 하나로 만들었다. 
 deploy-prodction.yml, deploy-developement.yml
 
-- ㅇ
-    
-    Runner을 2개로 만들어서 수행할 수 있지만 이는 오버스펙으로 보여서 workflow 파일을 2개로 나누었다.
+> Runner을 2개로 만들어서 수행할 수 있지만 이는 오버스펙으로 보여서 workflow 파일을 2개로 나누었다.
     
 
 deploy-development.yml
