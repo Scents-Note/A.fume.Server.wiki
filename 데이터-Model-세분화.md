@@ -68,26 +68,6 @@ models_moongos: Mongoose DB Entity에 대한 정의
 
 ## DTO
 
-Afume에서 DTO는 일반 DTO와 Controller를 위한 RequestDTO와 ResponseDTO로 나눠진다.
-
-### RequestDTO/ResponseDTO
-
-Layer간의 Transfer를 담당하는 것이 아닌, Client와 Server의 Transfer를 당당한다.
-RequestDTO는 Client → Server 방향에서 사용되는 DTO이다.
-ResponseDTO는 Server → Client 방향에서 사용되는 DTO이다.
-
-이는 Swagger의 Definition과 동일해야 한다.
-
-이를 /dto/request, /dto/response 폴더 아래에 **Class**로 정의한다. 
-
-**🚦** RequestDTO, Response DTO 규칙
-
-- Suffix를 각각 RequestDTO, ResponseDTO를 붙여준다.
-- data field 만 가지며 method를 가지지 않는다.
-- Presenter Layer에만 의존한다.
-
-### DTO
-
 Layer간에 통신을 위하여 사용하는 데이터 객체이다.
 
 **🚦** DTO 규칙
@@ -104,3 +84,20 @@ Value Object이며 Service Layer에서 Logic을 수행하기 위한 객체이다
 
 - VO는 Ready Only 객체이다. 즉 Immutable하다.
 - 객체의 모든 값이 같다면 동일한 객체이다.
+
+
+### Request/Response
+
+Layer간의 Transfer를 담당하는 것이 아닌, Client와 Server의 Transfer를 당당한다.
+Request는 Client → Server 방향에서 사용되는 DTO이다.
+Response는 Server → Client 방향에서 사용되는 DTO이다.
+
+이는 Swagger의 Definition과 동일해야 한다.
+
+이를 /request, /response 폴더 아래에 **Class**로 정의한다. 
+
+**🚦** Request, Response 규칙
+
+- Suffix를 각각 Request, Response를 붙여준다.
+- data field 만 가지며 method를 가지지 않는다.
+- Presenter Layer에만 의존한다.
